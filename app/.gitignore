@@ -1,0 +1,37 @@
+# Артефакты сборки и готовые APK/AAB
+build/
+app/build/
+app/release/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Кэш Gradle
+.gradle/
+captures/
+.navigation/
+output.json
+
+# Локальные пути к SDK и ключи подписи (никогда не коммитить)
+local.properties
+*.jks
+*.keystore
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Нативные сборки и дампы памяти
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Логи и системные файлы ОС
+*.log
+.DS_Store
+Thumbs.db
